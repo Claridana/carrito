@@ -1,0 +1,9 @@
+<body><div class="cart">
+    <h2>Productos</h2>
+    <ul>
+      <li *ngFor="let nombre of items">{{ nombre }}</li>
+    </ul>
+    <p *ngIf="!items.length" class="vacio">No hay productos aún</p>
+  </div>
+</body>
+  

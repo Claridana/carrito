@@ -1,0 +1,11 @@
+<div class="container">
+  
+    <p class="mensaje" *ngIf="mensaje">{{ mensaje }}</p>
+  
+    <app-agregar (agregar)="onAgregarProducto($event)"></app-agregar>
+  
+    <button class="fab" (click)="toggleCart()" aria-label="Abrir carrito">🛒</button>
+  
+    <app-cart *ngIf="mostrarCart" [items]="productos"></app-cart>
+  </div>
+  

@@ -1,0 +1,17 @@
+<body>
+<div class="container">
+  <h2>CARRO DE COMPRAS 🛍️</h2>
+
+  <form (ngSubmit)="onSubmit()" class="card">
+    <label for="nombre">AGREGAR PRODUCTO</label>
+    <input
+      id="nombre"
+      name="nombre"
+      [(ngModel)]="nombre"
+      placeholder="Nombre del producto"
+      required
+    />
+    <button type="submit">Agregar</button>
+  </form>
+</div>
+</body>

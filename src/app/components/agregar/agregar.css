@@ -1,0 +1,87 @@
+/* Fondo general */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #477583 ;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+  }
+  
+  /* Contenedor principal */
+  .container {
+    width: 100%;
+    max-width: 400px;
+    background: #ffffff;
+    padding: 32px 28px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+  }
+  
+  /* Título */
+  .container h2 {
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #1f2937;
+    font-size: 1.5rem;
+  }
+  
+  /* Formulario */
+  .card {
+    display: grid;
+    gap: 12px;
+    text-align: left;
+  }
+  
+  /* Label */
+  label {
+    font-weight: 600;
+    color: #374151;
+  }
+  
+  /* Input */
+  input {
+    padding: 10px 14px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+  }
+  
+  input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.3);
+  }
+  
+  /* Botón */
+  button {
+    background: linear-gradient(90deg, #63d2f1, #5cf69a);
+    color: #fff;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+  
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(99, 102, 241, 0.4);
+    opacity: 0.95;
+  }
+  
+  /* Animación sutil */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .container {
+    animation: fadeIn 0.8s ease-out;
+  }
+  
